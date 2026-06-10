@@ -1,0 +1,17 @@
+# Local IDE
+.vscode/
+
+# Data & caches
+cache_*.pkl
+output/
+logs/
+KITTI-360/
+r2flow/data/kitti_360/dataset/
+
+# Model weights (distribute via release / Drive)
+trained_model/*.pth
+
+# Python
+__pycache__/
+*.pyc
+.env
